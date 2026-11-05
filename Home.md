@@ -3,7 +3,7 @@
 ## Start here
 
 1. [Install and configure](Installation)
-2. [Commands and permissions](Commands-and-Permissions)
+2. [Commands and permissions](Commands-and-Permissions) · [Permission reference](Permissions)
 3. [Write translation keys](Placeholders)
 4. [Open the web editor](Web-Editor)
 

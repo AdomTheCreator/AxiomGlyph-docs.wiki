@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Commands and Permissions](Commands-and-Permissions)
+- [Permissions](Permissions)
 - [Placeholders](Placeholders)
 - [Web Editor](Web-Editor)
 - [Groups](Groups)
