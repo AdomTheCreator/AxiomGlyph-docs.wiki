@@ -44,8 +44,9 @@ language-file reset are required. See [Updates](Updates) for installation steps.
 - Check the text surfaces you rely on, particularly signs, books and equipment,
   before using a new server build in production.
 - The latest private build adds menu and inventory translations in Creative.
-  Full in-game review of this update remains open. Equipment and item-entity
-  displays in Creative, and editable book pages, retain their exclusions.
+  Full in-game review of this update remains open. Creative now has the same translation coverage as Survival, including
+  equipment and item-entity displays. Editable book pages remain unchanged
+  in both modes.
 - Language changes do not automatically refresh all existing visible text.
 - No performance percentage or long-running load guarantee is claimed.
 - Remote editor access also depends on your own HTTPS, firewall and hosting

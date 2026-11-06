@@ -42,8 +42,9 @@ remain active in both Survival and Creative, including after a mode change.
 Restart the server after updating the jar and reopen menus that were already
 visible. A configuration reload alone does not install the update.
 
-Equipment and item-entity displays retain their previous Creative restriction.
-Editable book pages remain excluded; signed books are supported.
+The latest build also supports equipment and item-entity displays in Creative.
+Creative has the same translation coverage as Survival. Editable book pages
+remain unchanged in both modes; signed books are supported.
 
 ## The editor link does not work
 

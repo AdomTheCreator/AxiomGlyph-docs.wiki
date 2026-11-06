@@ -52,8 +52,8 @@ Use `{{loc:menus.fishing}}` for a menu title, `{{loc:items.rod-name}}` for an it
   signs, bossbars and item displays may also need to be shown again.
 - Menu and inventory item names, lore and signed-book text are translated in
   Survival and Creative. Changing game mode does not disable these translations.
-  This includes cursor items and updates to individual slots. Equipment and
-  item-entity displays still have their previous Creative restriction.
+  This includes cursor items, updates to individual slots, equipment and
+  item-entity displays. Creative has the same translation coverage as Survival.
 - Signed books are supported. Editable book pages remain unchanged. Translated
   signed-book titles follow Minecraft's 32-character title limit.
 - Keep translation keys in the original plugin configuration. Editing a sign

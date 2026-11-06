@@ -39,3 +39,13 @@ interactions.
 
 Stop the server, replace the supplied jar and restart. Reopen any existing
 menus. No new configuration settings or language-file reset are required.
+
+### Same coverage in Survival and Creative
+
+The latest supplied build also translates equipment and item-entity displays
+in Creative. All supported translation features now have the same coverage
+in Survival and Creative, including after changing mode.
+
+Restart after installing the update. Already visible content may need to be
+shown again. Editable book pages remain unchanged in both modes; signed books
+are supported.
