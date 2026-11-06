@@ -29,3 +29,13 @@ for editor restore, retention and the scope of a catalog backup.
 No new settings or language-file reset are required. These improvements do
 not change the listed [compatibility limits](Compatibility). No jar or source
 download is provided through this Wiki.
+
+## Creative menu support — latest private 1.0.0 build
+
+Menu and inventory item names, lore and signed-book text remain translated in
+Survival and Creative. Switching between these modes no longer disables those
+translations. Original item properties are preserved during supported inventory
+interactions.
+
+Stop the server, replace the supplied jar and restart. Reopen any existing
+menus. No new configuration settings or language-file reset are required.

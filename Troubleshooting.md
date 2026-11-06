@@ -35,11 +35,15 @@ Changes apply the next time the content is shown. Reopen the menu or resend the
 affected content. A language change does not yet force a refresh of all visible
 signs, bossbars, items or open menus.
 
-## Item text stays untranslated in Creative
+## Menu items are untranslated in Creative
 
-This is intentional: Creative actions can send the displayed item back to the
-server. Use Survival for the currently supported item-localization flow.
-Writable book pages are also excluded; signed books are supported.
+Use the latest supplied private build. Menu and inventory translations now
+remain active in both Survival and Creative, including after a mode change.
+Restart the server after updating the jar and reopen menus that were already
+visible. A configuration reload alone does not install the update.
+
+Equipment and item-entity displays retain their previous Creative restriction.
+Editable book pages remain excluded; signed books are supported.
 
 ## The editor link does not work
 

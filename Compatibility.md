@@ -43,7 +43,9 @@ language-file reset are required. See [Updates](Updates) for installation steps.
 - Full in-game coverage on Minecraft 26.3 remains incomplete.
 - Check the text surfaces you rely on, particularly signs, books and equipment,
   before using a new server build in production.
-- Item translation in Creative and editable book pages remain excluded.
+- The latest private build adds menu and inventory translations in Creative.
+  Full in-game review of this update remains open. Equipment and item-entity
+  displays in Creative, and editable book pages, retain their exclusions.
 - Language changes do not automatically refresh all existing visible text.
 - No performance percentage or long-running load guarantee is claimed.
 - Remote editor access also depends on your own HTTPS, firewall and hosting
