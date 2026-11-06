@@ -31,6 +31,57 @@ Escape a literal separator as `\|` and a literal backslash as `\\` in the
 placeholder text. YAML has its own escaping rules; single-quoted YAML strings
 preserve backslashes as written.
 
+## Component boundaries and formatting
+
+An outgoing marker can span adjacent Adventure text components, including
+components with different colors or decorations. The surrounding text retains
+its colors, decorations, font, hover event, click event and insertion value.
+The translated text inherits unspecified formatting from the beginning of the
+marker; colors explicitly defined in the translation take precedence.
+
+Markers do not bridge non-text components such as keybinds. Existing hover and
+click metadata is preserved; this does not make every hover payload a separate
+translation surface.
+
+## Braces and nested arguments
+
+Balanced single braces are allowed in arguments. For example,
+
+`{{loc:calendar.notice|{MONDAY}}}`
+
+passes the literal text `{MONDAY}` as `{1}`. The same applies to names such
+as `{FORTUNA}`. Literal pipes and backslashes still need the escapes described
+above.
+
+For outgoing Adventure text, a marker already present inside an argument is
+resolved before its enclosing marker. This supports messages such as NightCore
+help entries that embed translated command argument names:
+
+`{{loc:help.entry|time day {{loc:arguments.world}}}}`
+
+With these language entries:
+
+```yaml
+messages:
+  help:
+    entry: '<gray>Command: <gold>{1}</gold></gray>'
+  arguments:
+    world: '{world}'
+```
+
+the visible text is `Command: time day {world}`.
+
+Nested results become plain argument text. Their MiniMessage tags are not
+injected into the enclosing translation. Marker-like text introduced by a
+translation value is not recursively executed, and argument values such as
+`{2}` are not substituted a second time. Unknown outer keys remain visible;
+unknown nested keys remain literal argument text. Processing has bounded
+nesting and a shared 100-marker lookup budget per component translation.
+
+This nested-argument behavior applies to outgoing Adventure text. PlaceholderAPI
+does not accept positional arguments; console logs use their own plain-text
+renderer and are not covered by this nested Adventure example.
+
 ## PlaceholderAPI format
 
 Plugins that process PlaceholderAPI placeholders can use:

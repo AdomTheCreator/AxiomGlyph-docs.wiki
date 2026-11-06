@@ -8,6 +8,20 @@ PacketEvents is enabled and the text field is covered by
 [Text coverage](Text-Coverage). For `%axiomglyph_...%`, confirm the producing
 plugin processes PlaceholderAPI and that PlaceholderAPI is installed.
 
+## An entire help entry appears as a marker
+
+Help systems may place another marker inside an argument, for example a
+translated world argument name inside a help-entry marker. The current private
+1.0.0 build handles these nested markers and markers split across differently
+styled adjacent text components. Older private builds with the same version
+number may lack these fixes.
+
+Stop the server and install the supplied updated jar, then start it normally.
+A language-file reload alone cannot update Java code. Check both the outer and
+inner keys and reopen or resend the help page. Keep existing translation files;
+deleting them is not required. See [Placeholders](Placeholders) for syntax and
+escaping examples.
+
 ## A player sees a different language
 
 A saved manual language choice takes precedence over the client locale. Confirm

@@ -17,6 +17,14 @@ The outgoing packet listener now handles:
 
 Item text is handled in full inventory contents, individual slots, cursor stacks, newer player-inventory packets, equipment, and item-stack entity metadata. Only changed stacks, component lists and sign NBT are copied. Other item components (custom model data, attributes, enchantments, etc.) are preserved. Terrain, heightmaps and lighting are not deliberately modified.
 
+## Marker formatting
+
+Adjacent text components may split a marker even when their colors or styles
+differ. AxiomGlyph reconstructs the marker while preserving surrounding text
+and its interactions. Explicit translation colors override the original marker
+color. Balanced brace arguments and nested argument markers are supported for
+outgoing Adventure text; see [Placeholders](Placeholders).
+
 ## Examples
 
 ```yaml
