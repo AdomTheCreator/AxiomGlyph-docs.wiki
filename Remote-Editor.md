@@ -52,6 +52,6 @@ Expose the proxy HTTPS port (normally TCP 443), not the backend port. Follow the
 
 ## Local access
 
-Leave `host: 127.0.0.1`, `public-url: ""`, and `tls.enabled: false` for local use. Listener/certificate changes require a restart. Translation reloads do not restart the web listener. Missing keys, an incorrect password, or an occupied port prevent the editor from starting and are reported in the Minecraft log.
+Leave `host: 127.0.0.1`, `public-url: ""`, and `tls.enabled: false` for local use. Editor network/certificate changes require a restart. Translation reloads do not restart the web editor. Missing keys, an incorrect password, or an occupied port prevent the editor from starting and are reported in the Minecraft log.
 
 The plugin cannot provision a domain, certificate, VPS firewall, port allocation, or NAT mapping on your behalf. The tests verify local HTTPS, session authentication and origin checks; public reachability depends on your deployment.

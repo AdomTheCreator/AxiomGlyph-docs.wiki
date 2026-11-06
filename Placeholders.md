@@ -31,17 +31,12 @@ Escape a literal separator as `\|` and a literal backslash as `\\` in the
 placeholder text. YAML has its own escaping rules; single-quoted YAML strings
 preserve backslashes as written.
 
-## Component boundaries and formatting
+## Colors and formatting
 
-An outgoing marker can span adjacent Adventure text components, including
-components with different colors or decorations. The surrounding text retains
-its colors, decorations, font, hover event, click event and insertion value.
-The translated text inherits unspecified formatting from the beginning of the
-marker; colors explicitly defined in the translation take precedence.
-
-Markers do not bridge non-text components such as keybinds. Existing hover and
-click metadata is preserved; this does not make every hover payload a separate
-translation surface.
+Markers still work when the other plugin applies different colors or styles
+to parts of the message. Surrounding text keeps its formatting, hover text,
+click actions and insertion text. Colors set in a translation take precedence
+over the marker's original color.
 
 ## Braces and nested arguments
 
@@ -53,9 +48,9 @@ passes the literal text `{MONDAY}` as `{1}`. The same applies to names such
 as `{FORTUNA}`. Literal pipes and backslashes still need the escapes described
 above.
 
-For outgoing Adventure text, a marker already present inside an argument is
-resolved before its enclosing marker. This supports messages such as NightCore
-help entries that embed translated command argument names:
+In supported player messages, you can use a translation key inside another
+key's argument. This is useful for help entries that include translated command
+argument names:
 
 `{{loc:help.entry|time day {{loc:arguments.world}}}}`
 
@@ -71,16 +66,13 @@ messages:
 
 the visible text is `Command: time day {world}`.
 
-Nested results become plain argument text. Their MiniMessage tags are not
-injected into the enclosing translation. Marker-like text introduced by a
-translation value is not recursively executed, and argument values such as
-`{2}` are not substituted a second time. Unknown outer keys remain visible;
-unknown nested keys remain literal argument text. Processing has bounded
-nesting and a shared 100-marker lookup budget per component translation.
+Arguments are plain text. Put the colors and formatting you want in the
+enclosing translation. An argument containing `{2}` stays literal; it is not
+treated as another argument to fill. Unknown outer keys remain visible, and
+unknown keys inside an argument stay as written.
 
-This nested-argument behavior applies to outgoing Adventure text. PlaceholderAPI
-does not accept positional arguments; console logs use their own plain-text
-renderer and are not covered by this nested Adventure example.
+Use this nested syntax in supported player messages. PlaceholderAPI does not
+accept positional arguments; use simple keys for console messages.
 
 ## PlaceholderAPI format
 
@@ -116,13 +108,12 @@ console:
   language: en_US
 ```
 
-From AxiomGlyph's load phase, explicit `{{loc:key|argument}}` and
-`%axiomglyph_key%` tokens passing through the root Log4j logger are resolved in
-this language. Formatting becomes plain text, while log metadata and exceptions
-are preserved. Unknown keys remain visible. Ordinary log text and exception
-stack traces are not machine-translated. Messages emitted before AxiomGlyph loads are not rewritten.
-The hook is installed before normal plugin enable messages, so other plugins'
-startup keys can be resolved even if they enable before AxiomGlyph.
+Set `console.language` to the language ID you want for console messages.
+Recognized `{{loc:key|argument}}` and `%axiomglyph_key%` placeholders use this
+language, including supported startup messages from other plugins. Console
+output is plain text. Unknown keys stay visible, and ordinary log messages and
+error reports are not automatically translated. Messages shown before AxiomGlyph
+loads cannot be translated.
 
-Run `/ag language reload` after changing console configuration. Editor changes
-to translations update the console snapshot when saved.
+Run `/ag language reload` after changing console configuration. Translation
+changes saved in the editor also apply to subsequent console messages.

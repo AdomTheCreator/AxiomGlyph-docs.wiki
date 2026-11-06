@@ -13,11 +13,11 @@ plugin processes PlaceholderAPI and that PlaceholderAPI is installed.
 Help systems may place another marker inside an argument, for example a
 translated world argument name inside a help-entry marker. The current private
 1.0.0 build handles these nested markers and markers split across differently
-styled adjacent text components. Older private builds with the same version
+styled messages. Older private builds with the same version
 number may lack these fixes.
 
 Stop the server and install the supplied updated jar, then start it normally.
-A language-file reload alone cannot update Java code. Check both the outer and
+A language-file reload alone does not install a plugin update. Check both the outer and
 inner keys and reopen or resend the help page. Keep existing translation files;
 deleting them is not required. See [Placeholders](Placeholders) for syntax and
 escaping examples.
@@ -31,7 +31,7 @@ file for the desired language.
 
 ## Existing text does not change immediately
 
-Translations are applied when packets are sent. Reopen the menu or resend the
+Changes apply the next time the content is shown. Reopen the menu or resend the
 affected content. A language change does not yet force a refresh of all visible
 signs, bossbars, items or open menus.
 

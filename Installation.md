@@ -30,4 +30,4 @@ come from filenames, such as `en_US.yml`.
 
 The editor binds to `127.0.0.1:8765` by default. Open the session link on the
 server computer, or configure [HTTPS access](Remote-Editor) for another PC.
-Listener and certificate changes require a full server restart.
+Editor network and certificate changes require a full server restart.

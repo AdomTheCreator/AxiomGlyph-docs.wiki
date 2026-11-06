@@ -17,19 +17,15 @@ for editor restore, retention and the scope of a catalog backup.
 
 ## Private 1.0.0 marker fixes — 2026-11-06
 
-- Resolve outgoing markers split across adjacent text components with different
-  colors and styles, preserving surrounding formatting and interactions.
+- Translate markers correctly in messages that use mixed colors and styles,
+  preserving surrounding formatting and interactions.
 - Accept balanced single braces in arguments, including `{FORTUNA}` and
   `{MONDAY}`, with escaped separators and backslashes.
-- Resolve nested argument markers in outgoing Adventure text, including
-  NightCore help entries, without reparsing marker text introduced by a
-  translated value.
+- Support translation keys inside player-message arguments, including
+  NightCore help entries.
 - Retain Creative and unknown-game-mode item guards. Existing language files
   and configuration do not need to be reset.
 
-Verification: Java 21 target compilation, 60 styled-marker assertions, nested
-help/hover and escaping checks, console and concurrency regressions, and
-simulated 26.3 item-name/lore serialization, chat/title and Creative-guard tests
-passed. These checks do not extend the published live-server compatibility
-matrix or certify all third-party plugin versions. No jar or source download
-is published with this documentation update.
+No new settings or language-file reset are required. These improvements do
+not change the listed [compatibility limits](Compatibility). No jar or source
+download is provided through this Wiki.

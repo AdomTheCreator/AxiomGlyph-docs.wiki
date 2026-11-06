@@ -12,7 +12,7 @@ Unsupported locales use `default-language`.
 A saved manual choice from `/ag language` or an administrator always takes
 precedence. Client detection is session data and is cleared on disconnect;
 manual choices are stored in `players.yml`. Disable detection to use the default
-for players without a manual choice. No change forces already visible packet
+for players without a manual choice. No change forces already visible
 content to refresh; see TEXT-SURFACES.md.
 
 ## Preference saves

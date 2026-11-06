@@ -9,7 +9,7 @@ and bug reports. Opening the base address alone does not authorize API access.
 
 The editor binds to `127.0.0.1:8765` by default. Open the link on the computer
 running the Minecraft server. To connect from elsewhere, follow
-[External editor access](Remote-Editor). Listener changes require a restart.
+[External editor access](Remote-Editor). Editor network changes require a restart.
 
 ## Edit translations
 

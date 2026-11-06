@@ -14,8 +14,8 @@
 | [Groups](Groups) | Organize keys by plugin or feature |
 | [Languages and backups](Languages-and-Backups) | Client detection, manual choices, saves, retention and restore |
 | [Remote editor](Remote-Editor) | Configure HTTPS on a VPS or dedicated server |
-| [Text coverage](Text-Coverage) | Supported packet fields and known boundaries |
-| [Compatibility](Compatibility) | Exact local server builds and verification scope |
+| [Text coverage](Text-Coverage) | Supported text and current limitations |
+| [Compatibility](Compatibility) | Server versions and compatibility limits |
 | [Troubleshooting](Troubleshooting) | Missing keys, editor connections and preference issues |
 | [Updates](Updates) | Updating and restoring a previous installation |
 
