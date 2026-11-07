@@ -10,6 +10,7 @@
 - [Languages and Backups](Languages-and-Backups)
 - [Remote Editor](Remote-Editor)
 - [Text Coverage](Text-Coverage)
+- [Platforms and networks](Platforms-and-Networks)
 - [Compatibility](Compatibility)
 - [Troubleshooting](Troubleshooting)
 - [Updates](Updates)

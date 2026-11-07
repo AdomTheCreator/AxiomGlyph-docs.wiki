@@ -1,5 +1,7 @@
 # Commands and permissions
 
+This guide covers the server edition. For the experimental Velocity preview, see [Platforms and networks](Platforms-and-Networks).
+
 See [Permissions](Permissions) for defaults, LuckPerms examples and editor access scope.
 
 | Command | Purpose | Permission |

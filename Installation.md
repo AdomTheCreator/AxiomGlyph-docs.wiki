@@ -1,5 +1,7 @@
 # Installation
 
+This guide covers the server edition. For the experimental Velocity preview, see [Platforms and networks](Platforms-and-Networks).
+
 There is currently no public download. These instructions apply to an authorized
 development copy supplied by the project owner.
 
