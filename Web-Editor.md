@@ -2,7 +2,8 @@
 
 ## Open a session
 
-Run `/ag editor` with `axiomglyph.editor` permission (operators by default).
+Run `/ag editor` with `axiomglyph.editor` permission (operators by default), or
+with the restricted translator grants described in [Permissions](Permissions).
 Open the generated link. It grants editing access for 30 minutes and is invalid
 after a server restart. Do not share session links or include them in screenshots
 and bug reports. Opening the base address alone does not authorize API access.
@@ -42,6 +43,41 @@ server, and revokes the session only after successful verification. A validation
 network or disk error keeps the interface available so you can recover your work.
 Closing the browser tab does not save an unfinished draft.
 
-Editor writes are staged and verified. Recoverable batch failures attempt to
-restore the previous files. Backups remain necessary for a process crash or
-machine failure; they are not an off-site copy of the server data.
+Keep backups for recovery after a process crash or machine failure. Server
+backups are not an off-site copy of the data.
+
+## Checks before saving
+
+Invalid placeholder names and malformed translation markers block Save and
+Save and exit. Empty language fields and different argument sets show a warning;
+you can continue when intentional, including when relying on fallback text.
+Duplicate destination keys are rejected.
+
+## Preview
+
+Each language field has a Preview button for its unsaved text. Enter sample
+arguments as one name=value per line, for example 1=Diamond or player=Alex.
+Preview does not save. Browser fonts, obfuscation, interactions and game-specific
+components can differ from Minecraft. Use /ag preview <language> <key> [arguments...]
+in game to check a loaded key. See [Commands](Commands-and-Permissions).
+
+## Concurrent changes
+
+If another editor saves, or files change externally, a stale save is refused.
+Your draft remains open. Copy text you want to keep, use Reload files, and reopen
+the translation before applying your changes. Reload files asks before discarding
+an open draft. Translator sessions need an administrator to reload external edits.
+There is no automatic merge or forced overwrite. Avoid editing files during a save.
+
+## Import and export
+
+Administrators can open Import / export in the sidebar and download a YAML file
+for one language, optionally filtered to one group. The export contains that
+language's explicit translations, not fallback text. See [Import and export](Import-and-Export).
+
+## Restricted translators
+
+Translator sessions display only assigned languages and groups. They can edit
+existing translation text but cannot create, rename or delete keys, manage
+languages or groups, restore backups, import/export or reload files.
+See [Permissions](Permissions) for setup and session lifetime.

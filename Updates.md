@@ -61,3 +61,22 @@ clients is not compatible with the current dependency combination.
 The latest private test build also improves colored sign translations. Existing
 language files do not need to be reset. No operational server update or public
 jar download is performed by publishing this documentation.
+
+## Editor and diagnostics — current private 1.0.0 build
+
+- Use /ag doctor for a YAML problem report, or a clean-result message.
+- Preview unsaved translations and sample arguments in the editor; use
+  /ag preview <language> <key> [arguments...] for a loaded key in game.
+- Review warnings before saving and reload data when another edit conflicts.
+- Import/export YAML translations by language or group with a change preview.
+- Give translators access to selected languages and groups using the new grants.
+- Evaluate optional receiving backends for centrally managed Velocity translations.
+
+See [Diagnostics](Diagnostics), [Web editor](Web-Editor),
+[Import and export](Import-and-Export), [Permissions](Permissions) and
+[Network synchronization](Network-Synchronization).
+
+Existing configuration and translation files can be kept. Network mode is opt-in
+and remains experimental; no environment variables are enabled automatically.
+Restart after replacing the jar. Generate a new editor link and refresh the page
+to load the updated interface. No public binary or source download is provided.

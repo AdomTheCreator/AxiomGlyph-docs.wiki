@@ -11,6 +11,9 @@
 
 | Guide | Purpose |
 | --- | --- |
+| [Diagnostics](Diagnostics) | Check configuration and read problem reports |
+| [Import and export](Import-and-Export) | Exchange YAML translations with a change preview |
+| [Network synchronization](Network-Synchronization) | Experimental Velocity authority and receiving backends |
 | [Groups](Groups) | Organize keys by plugin or feature |
 | [Languages and backups](Languages-and-Backups) | Client detection, manual choices, saves, retention and restore |
 | [Remote editor](Remote-Editor) | Configure HTTPS on a VPS or dedicated server |
@@ -21,5 +24,4 @@
 | [Updates](Updates) | Updating and restoring a previous installation |
 
 Plugin binaries and source are not published in this repository. The plugin is
-not generally available yet. Documentation examples are for the development
-snapshot and may change before release.
+not generally available yet. Documentation examples are for the current private build and may change before release.

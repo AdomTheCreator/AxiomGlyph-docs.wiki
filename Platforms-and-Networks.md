@@ -47,9 +47,10 @@ existing `messages:` format. Groups remain part of dotted keys, such as
 
 Use `/axiomglyph` if another proxy plugin already owns `/ag`.
 
-**Use one active AxiomGlyph translation edition per connection. Do not combine
-the current server edition and the Velocity preview on the same network yet.**
-Support for a coordinated backend companion is not available in this preview.
+Use one active packet-translation edition per connection. For backend
+PlaceholderAPI and console integrations, an optional experimental receiving mode
+is now available: see [Network synchronization](Network-Synchronization).
+It disables backend packet translation while receiving catalogs from Velocity.
 
 ## Checked network combinations
 

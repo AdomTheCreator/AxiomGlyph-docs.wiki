@@ -10,7 +10,10 @@ See [Permissions](Permissions) for defaults, LuckPerms examples and editor acces
 | `/ag language <code>` | Choose your language | `axiomglyph.use` |
 | `/ag language <player> <code>` | Set another player's language | `axiomglyph.others` |
 | `/ag language reload` | Reload configuration and translations | `axiomglyph.reload` |
-| `/ag editor` | Create an administrator editor session | `axiomglyph.editor` |
+| `/ag editor` | Open an administrator or restricted translator session | `axiomglyph.editor` or `axiomglyph.translate` with language/group grants |
+| `/ag doctor` | Check language files and write a YAML report when problems are found | `axiomglyph.doctor` |
+| `/ag preview <language> <key> [arguments...]` | Preview a loaded translation in game | `axiomglyph.preview` |
+| `/ag network` | Show standalone or receiving-backend synchronization status | `axiomglyph.doctor` |
 
 `axiomglyph.use` is granted to players by default. Other permissions default to
 operators. Opening a language selector does not require editor permission.
