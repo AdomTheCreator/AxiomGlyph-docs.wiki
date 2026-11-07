@@ -7,7 +7,7 @@ Choose the edition for the platform where you will install it.
 | --- | --- |
 | Paper, Purpur, Folia | Existing server edition; see [Compatibility](Compatibility) for checked builds |
 | Bukkit / CraftBukkit / Spigot | Compatibility is not yet confirmed |
-| Velocity | Experimental separate preview for isolated evaluation on Velocity 4.3.0 |
+| Velocity | Experimental separate preview; use a checked combination below |
 | BungeeCord | Planned; no working edition is available yet |
 | Waterfall | Not supported; upstream is no longer maintained |
 
@@ -24,9 +24,9 @@ the matching translations in the proxy's language files. Text without a
 translation key is not automatically translated.
 
 The preview targets the same player-text features as the server edition,
-including menus and item text in Creative. Full use across multiple connected
-servers has not yet been verified. Do not treat it as a production-ready
-replacement for the server edition.
+including menus and item text in Creative. Local checks have covered two connected backends, independent player languages,
+server switching, reconnect and Creative inventory use. Broader game-client
+verification remains open; this is still a preview.
 
 For an isolated evaluation, use the separate AxiomGlyph Velocity jar with
 **PacketEvents for Velocity 2.14.0** on the proxy. Do not put the Velocity jar
@@ -50,6 +50,20 @@ Use `/axiomglyph` if another proxy plugin already owns `/ag`.
 **Use one active AxiomGlyph translation edition per connection. Do not combine
 the current server edition and the Velocity preview on the same network yet.**
 Support for a coordinated backend companion is not available in this preview.
+
+## Checked network combinations
+
+With PacketEvents for Velocity **2.14.0**:
+
+| Proxy | Minecraft clients and Paper backends | Status |
+| --- | --- | --- |
+| Velocity 4.3.0 build 44 | 1.21.11, Paper build 132 | Checked locally with two backends |
+| Velocity 3.4.0-SNAPSHOT build 563 | 1.21, Paper build 130 | Checked locally with two backends |
+| Velocity 4.3.0 build 44 | 1.21 | Not compatible with the current dependency combination |
+
+Choose a checked combination for evaluation. A newer proxy does not guarantee
+compatibility with every older client. Minecraft 26.3 network traffic and a full
+official-client review are not covered by these results.
 
 ## Features still limited to the server edition
 

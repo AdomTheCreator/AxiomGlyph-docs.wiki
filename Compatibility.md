@@ -55,3 +55,7 @@ language-file reset are required. See [Updates](Updates) for installation steps.
 See [Text coverage](Text-Coverage) for feature limits and
 [Languages and backups](Languages-and-Backups) for language management and
 recovery.
+
+## Proxy edition
+
+The table above describes the server edition. See [Platforms and networks](Platforms-and-Networks) for the separate experimental Velocity edition, its checked network combinations and exclusions.

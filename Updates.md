@@ -49,3 +49,15 @@ in Survival and Creative, including after changing mode.
 Restart after installing the update. Already visible content may need to be
 shown again. Editable book pages remain unchanged in both modes; signed books
 are supported.
+
+## Velocity preview evaluation
+
+The separate Velocity preview has been checked locally with two backends,
+individual player languages, server switching, reconnect and Creative items.
+Use the specific [checked combinations](Platforms-and-Networks) rather than
+assuming every proxy/client version is supported. Velocity 4.3.0 with 1.21
+clients is not compatible with the current dependency combination.
+
+The latest private test build also improves colored sign translations. Existing
+language files do not need to be reset. No operational server update or public
+jar download is performed by publishing this documentation.
